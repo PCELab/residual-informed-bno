@@ -1,0 +1,26 @@
+# Proposed environment for the current repository (Linux x86-64).
+# Not a verified export of the original manuscript runs.
+# Legacy FE libraries are installed through conda, not the pip fenics metapackage.
+name: ri-bno
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - fenics=2019.1.0
+  - mshr=2019.1.0
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - matplotlib=3.8.4
+  - mpi4py
+  - petsc4py
+  - h5py
+  - pip
+  - pip:
+      - hippylib==3.1.0
+      - torch==2.5.1
+      - gpytorch==1.14.2
+      - linear_operator==0.6
+      - opencv-python-headless==4.10.0.84
+# Supply geometric_mcmc and project-specific utilities separately.
+# Use an appropriate PyTorch CUDA build on GPU systems.
